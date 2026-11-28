@@ -3,32 +3,32 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prapti Wamre — Software Engineer</title>
+  <title>Prapti Wamre — Full Stack Developer</title>
   <meta name="description" content="Prapti Wamre is a software engineer working with Spring Boot, Angular, and React. She designs and builds production web products and is open to full-time roles and freelance projects." />
   <meta name="author" content="Prapti Wamre" />
-  <meta name="theme-color" content="#1b3129" />
+  <meta name="theme-color" content="#07060b" />
   <link rel="canonical" href="https://praptiwamre.netlify.app/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Prapti Wamre — Software Engineer" />
+  <meta property="og:title" content="Prapti Wamre — Full Stack Developer" />
   <meta property="og:description" content="Design and development, from the interface to deployment. Open to full-time roles and freelance projects." />
   <meta property="og:url" content="https://praptiwamre.netlify.app/" />
   <meta property="og:image" content="https://praptiwamre.netlify.app/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Prapti Wamre — Software Engineer" />
+  <meta name="twitter:title" content="Prapti Wamre — Full Stack Developer" />
   <meta name="twitter:description" content="Design and development, from the interface to deployment." />
   <meta name="twitter:image" content="https://praptiwamre.netlify.app/og.png" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,480;1,9..144,560&family=Outfit:wght@360;400;500;560&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,480&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Prapti Wamre",
-    "jobTitle": "Software Engineer",
+    "jobTitle": "Full Stack Developer",
     "email": "prapti98907@gmail.com",
     "address": {
       "@type": "PostalAddress",
@@ -46,6 +46,7 @@
 </head>
 <body>
   <a class="skip" href="#work">Skip to work</a>
+  <div id="field" aria-hidden="true"></div>
   <div class="fluid" aria-hidden="true">
     <span class="orb orb-a"></span>
     <span class="orb orb-b"></span>
@@ -59,51 +60,36 @@
   </svg>
 
   <header class="site-header">
-    <a class="logo" href="#top">Prapti Wamre</a>
+    <a class="logo" href="#top">PW<span class="star" aria-hidden="true">*</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
-      <a href="#work">Work</a>
       <a href="#about">About</a>
+      <a href="#work">Selected work <span class="nav-count">5</span></a>
       <a href="#experience">Experience</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-      <a class="status" href="#contact"><span class="dot" aria-hidden="true"></span>Open to work</a>
+      <a href="#contact">Let's connect</a>
     </nav>
-    <a class="status" href="#contact"><span class="dot" aria-hidden="true"></span>Open to work</a>
   </header>
+  <p class="rail" id="rail">01 / Hello</p>
 
   <main id="top">
-    <section class="hero">
+    <section class="hero" data-label="01 / Hello">
       <div class="wrap hero-grid">
-        <div>
-          <p class="kicker rise">Software engineer · Bengaluru and remote</p>
-          <h1 class="rise d1">Hi, I'm<br /><em>Prapti.</em></h1>
-          <p class="deck rise d2">A software engineer who works across design and development.</p>
-          <p class="lede rise d3">I build scalable web products with Spring Boot, Angular, and React. Clean UI, a solid backend, and deployment included.</p>
-          <div class="actions rise d3">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span>Bengaluru · Open to work</p>
+          <h1>Prapti<span class="surname">Wamre<span class="star" aria-hidden="true">*</span></span></h1>
+          <p class="hero-role">Full Stack Developer <a href="https://www.eduhubspot.com" target="_blank" rel="noopener noreferrer">@ EduHubSpot</a></p>
+          <p class="lede">Freelance, design through deployment. Spring Boot, Angular, and React.</p>
+          <div class="actions">
             <a class="btn" href="#work">View my work</a>
             <a class="btn btn--ghost" href="#contact">Hire me</a>
             <a class="btn btn--text" href="/Prapti-Wamre-CV.pdf" download>Download CV</a>
           </div>
         </div>
-        <aside class="hero-side" aria-label="At a glance">
-          <figure class="portrait">
+        <aside class="hero-side" aria-label="Portrait">
+          <figure class="portrait" data-field="/images/portrait.png">
             <img src="/images/portrait.png" alt="Prapti Wamre" width="516" height="646" />
+            <figcaption>01 — From the screen to the deploy</figcaption>
           </figure>
-          <dl class="glance">
-            <div>
-              <dt>Now</dt>
-              <dd>Software Developer, EduHubSpot<span>August 2025 — present · Remote</span></dd>
-            </div>
-            <div>
-              <dt>Before</dt>
-              <dd>Technical Consultant Intern, Edureka<span>July 2024 — June 2025 · Bengaluru</span></dd>
-            </div>
-            <div>
-              <dt>Also</dt>
-              <dd>Freelance, design through deployment<span>Web apps, email, and integrations</span></dd>
-            </div>
-          </dl>
         </aside>
       </div>
       <div class="wrap">
@@ -117,7 +103,7 @@
       </div>
     </section>
 
-    <section class="manifesto" aria-labelledby="manifesto-title">
+    <section class="manifesto" data-label="02 / Approach" aria-labelledby="manifesto-title">
       <div class="wrap manifesto-grid">
         <div>
           <p class="kicker">How I take the work</p>
@@ -132,7 +118,7 @@
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section" id="about" data-label="03 / About">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">About</p>
@@ -140,12 +126,12 @@
         </div>
         <div class="about-layout">
           <div class="about-copy">
-            <p>I am a software engineer in Bengaluru. I work remote on a live ed-tech product, and I take freelance products from the first screen through deployment.</p>
+            <p>I am a software engineer in Bengaluru. I work on a live ed-tech product, and I take freelance products from the first screen through deployment.</p>
             <p>The work I want is the whole path: an interface with a point of view, an API the next person can read, and a release that leaves the laptop. Spring Boot and Angular are the daily tools. React, Node, Python, and the deploy side sit beside them.</p>
             <p class="open-line"><strong>Currently open to: full-time roles and freelance projects.</strong></p>
           </div>
           <ul class="facts">
-            <li><span>Based</span><strong>Bengaluru, open to remote</strong></li>
+            <li><span>Based</span><strong>Bengaluru</strong></li>
             <li><span>Focus</span><strong>Web products, end to end</strong></li>
             <li><span>Core stack</span><strong>Java, Spring Boot, Angular, React</strong></li>
             <li><span>Range</span><strong>UI, APIs, data, and deploy</strong></li>
@@ -154,7 +140,7 @@
       </div>
     </section>
 
-    <section class="section section--tight" id="work">
+    <section class="section section--tight" id="work" data-label="04 / Selected work">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Selected work</p>
@@ -170,16 +156,17 @@
             <a class="outlink" href="https://www.eduhubspot.com" target="_blank" rel="noopener noreferrer">eduhubspot.com</a>
           </div>
           <h3>EduHubSpot</h3>
-          <p class="role">Software Developer · August 2025 — present · Remote</p>
+          <p class="role">Full Stack Developer · August 2025 — present</p>
           <div class="chapter-grid">
-            <figure class="shot">
-              <img src="/images/eduhubspot.jpg" alt="EduHubSpot homepage" width="1024" height="568" loading="lazy" />
+            <figure class="shot" data-field="/images/eduhubspot.jpg">
+              <img src="/images/eduhubspot.jpg" alt="EduHubSpot homepage" width="1024" height="568" />
               <figcaption>eduhubspot.com</figcaption>
             </figure>
             <div class="story">
               <div class="detail">
                 <h4>The work</h4>
-                <p>EduHubSpot is a live learning product. I joined as a software developer in August 2025 and ship features on the production codebase, remote. The job runs from the API to the screen: Spring Boot on the backend, Angular on the learner-facing UI, and the email and design system that sit around both.</p>
+                <p>EduHubSpot is a live learning product. I joined as a full stack developer in August 2025 and ship features on the production codebase. The web work runs from the API to the screen: Spring Boot on the backend, Angular on the learner-facing site, and the email and design system that sit around both.</p>
+                <p>I also build the mobile app in React Native, for Android and iOS. That includes sign-in, the dashboard, live classes, the practice simulator, certificates, and push notifications. The app uses the same Spring Boot API as the website.</p>
                 <p>A feature usually means a controller and service on the API, then an Angular component and feature module so the page matches the rest of the product. When the same visual decision would otherwise be copied into the next page, it goes into the design system instead. Brand colors and coupon badges live there, so a new page does not invent its own version.</p>
                 <p>Email is part of the product, not an afterthought. I have shipped 14 templates and 35 web pages, plus reporting dashboards the team uses. The volume is the proof that this is production work: 228 merged pull requests and 500+ commits across 10 repositories.</p>
               </div>
@@ -191,9 +178,10 @@
                   <li>14 email templates and 35 web pages</li>
                   <li>Design system for brand colors and coupon badges</li>
                   <li>Reporting dashboards</li>
+                  <li>React Native app for Android and iOS: dashboard, live classes, simulator, and notifications</li>
                 </ul>
               </div>
-              <p class="stack">Skills in use: Java, Spring Boot, Angular, TypeScript, HTML and CSS, email design</p>
+              <p class="stack">Skills in use: Java, Spring Boot, Angular, TypeScript, React Native, HTML and CSS, email design</p>
             </div>
           </div>
           <dl class="stats">
@@ -212,8 +200,8 @@
           <p class="role">Freelance project · Buyer and supplier platform</p>
           <div class="chapter-grid">
             <div class="shot-pair">
-              <figure class="shot">
-                <img src="/images/xakot-buyer.png" alt="Xakot buyer dashboard, audit trail" width="1024" height="579" loading="lazy" />
+              <figure class="shot" data-field="/images/xakot-buyer.png">
+                <img src="/images/xakot-buyer.png" alt="Xakot buyer dashboard, audit trail" width="1024" height="579" />
                 <figcaption>Buyer dashboard</figcaption>
               </figure>
               <figure class="shot">
@@ -299,8 +287,8 @@
           <p class="role">Simulated wealth and trading platform · Paper trading only</p>
           <div class="chapter-grid">
             <div class="shot-stack">
-            <figure class="shot">
-              <img src="/images/finpilot.png" alt="FinPilot wealth overview" width="1024" height="593" loading="lazy" />
+            <figure class="shot" data-field="/images/finpilot.png">
+              <img src="/images/finpilot.png" alt="FinPilot wealth overview" width="1024" height="593" />
               <figcaption>Wealth overview · simulated</figcaption>
             </figure>
             <figure class="arch">
@@ -397,7 +385,7 @@
       </div>
     </section>
 
-    <section class="section section--tight" id="experience">
+    <section class="section section--tight" id="experience" data-label="05 / Experience">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Experience</p>
@@ -407,11 +395,12 @@
           <li>
             <p class="when">Aug 2025 — Present</p>
             <div>
-              <h3>Software Developer</h3>
-              <p class="where">EduHubSpot · Remote</p>
-              <p>Production engineering on a live ed-tech product. A feature starts in Spring Boot, lands in an Angular module, and often includes the email or the dashboard around it. Shared visuals go into a design system so the next page does not fork the brand.</p>
+              <h3>Full Stack Developer</h3>
+              <p class="where">EduHubSpot</p>
+              <p>Production work on a live ed-tech product, across the API, the Angular site, and the React Native app. A feature starts in Spring Boot, lands in an Angular module or a mobile screen, and often includes the email or the dashboard around it.</p>
               <ul class="points">
                 <li>Spring Boot controllers and services, and Angular feature modules</li>
+                <li>React Native for Android and iOS: dashboard, live classes, simulator, and notifications</li>
                 <li>14 email templates, 35 web pages, and reporting dashboards</li>
                 <li>Design system for brand colors and coupon badges</li>
                 <li>228 merged pull requests and 500+ commits across 10 repositories</li>
@@ -435,16 +424,26 @@
       </div>
     </section>
 
-    <section class="section section--tight" id="skills">
+    <section class="section section--tight" id="skills" data-label="06 / Skills">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Skills</p>
           <div>
             <h2>Grouped the way I use them.</h2>
-            <p>Every name here is used on the work above. EduHubSpot is the Angular and Spring Boot proof. Xakot and Zyvotrix are the product proof. FinPilot and Trustify are the system-design proof.</p>
+            <p>Every name here is used on the work above. EduHubSpot is the Angular, Spring Boot, and React Native proof. Xakot and Zyvotrix are the product proof. FinPilot and Trustify are the system-design proof.</p>
           </div>
         </div>
         <ul class="skill-groups">
+          <li>
+            <h3>Mobile</h3>
+            <p class="used">The EduHubSpot learner app. React Native, shared with the same API as the website.</p>
+            <ul>
+              <li>React Native</li>
+              <li>Android and iOS</li>
+              <li>React Navigation</li>
+              <li>Redux</li>
+            </ul>
+          </li>
           <li>
             <h3>Frontend</h3>
             <p class="used">EduHubSpot is Angular. Xakot, Zyvotrix, FinPilot, and Trustify are React and TypeScript.</p>
@@ -512,7 +511,7 @@
       </div>
     </section>
 
-    <section class="section section--tight" id="certifications">
+    <section class="section section--tight" id="certifications" data-label="07 / Certifications">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Certifications</p>
@@ -537,7 +536,7 @@
       </div>
     </section>
 
-    <section class="section" id="services">
+    <section class="section" id="services" data-label="08 / For clients">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">For clients</p>
@@ -549,30 +548,38 @@
         <ol class="service-list">
           <li>
             <span class="num">01</span>
-            <h3>Website and web app development</h3>
-            <p>React or Angular on the front, Spring Boot or Node.js on the back. A product, not a pile of pages.</p>
+            <div>
+              <h3>Website and web app development</h3>
+              <p>React or Angular on the front, Spring Boot or Node.js on the back. A product, not a pile of pages.</p>
+            </div>
           </li>
           <li>
             <span class="num">02</span>
-            <h3>UI and email design</h3>
-            <p>Transactional email, landing pages, and design systems that a developer can actually implement.</p>
+            <div>
+              <h3>UI and email design</h3>
+              <p>Transactional email, landing pages, and design systems that a developer can actually implement.</p>
+            </div>
           </li>
           <li>
             <span class="num">03</span>
-            <h3>Technical SEO and website audit</h3>
-            <p>Performance, accessibility, and indexing. A written before and after, not a vague score.</p>
+            <div>
+              <h3>Technical SEO and website audit</h3>
+              <p>Performance, accessibility, and indexing. A written before and after, not a vague score.</p>
+            </div>
           </li>
           <li>
             <span class="num">04</span>
-            <h3>Integrations and automation</h3>
-            <p>Payments, WhatsApp, and AI chat, wired into the product you already have.</p>
+            <div>
+              <h3>Integrations and automation</h3>
+              <p>Payments, WhatsApp, and AI chat, wired into the product you already have.</p>
+            </div>
           </li>
         </ol>
         <p class="cta-line">Have a project to discuss? <a href="mailto:prapti98907@gmail.com">Email me.</a></p>
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="contact" id="contact" data-label="09 / Let's connect">
       <div class="wrap contact-grid">
         <div>
           <p class="kicker">Contact</p>
@@ -607,11 +614,12 @@
       <div class="wrap">
         <footer class="site-footer">
           <p>Prapti Wamre · Software engineer</p>
-          <p>© <span data-year>2026</span> · Bengaluru and remote</p>
+          <p>© <span data-year>2026</span> · Bengaluru</p>
         </footer>
       </div>
     </section>
   </main>
+  <script src="/js/field.js"></script>
   <script src="/js/main.js"></script>
 </body>
 </html>

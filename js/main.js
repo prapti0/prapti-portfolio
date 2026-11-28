@@ -44,6 +44,21 @@ if (certsButton && moreCerts) {
 const year = document.querySelector("[data-year]");
 if (year) year.textContent = String(new Date().getFullYear());
 
+const rail = document.querySelector("#rail");
+const stops = document.querySelectorAll("[data-label]");
+
+const paintRail = () => {
+  if (!rail || !stops.length) return;
+  let current = stops[0];
+  stops.forEach((node) => {
+    if (node.getBoundingClientRect().top < 140) current = node;
+  });
+  rail.textContent = current.dataset.label || rail.textContent;
+};
+
+paintRail();
+window.addEventListener("scroll", paintRail, { passive: true });
+
 const jumpToHash = () => {
   const id = (location.hash || "").replace("#", "") || new URLSearchParams(location.search).get("at");
   if (!id) return;

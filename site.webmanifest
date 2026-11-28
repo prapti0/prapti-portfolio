@@ -1,0 +1,16 @@
+{
+  "name": "Prapti Wamre",
+  "short_name": "Prapti",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3eee6",
+  "theme_color": "#1b3129",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
